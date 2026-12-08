@@ -1,21 +1,72 @@
-<h1 align="center">Hi👋, I'm Rohini😊</h1>
-<h3 align="center">I make websites happen.</h3>
+<h1 align="center">Hi 👋, I'm Rohini</h1>
+<h3 align="center">Full stack developer · Java and Spring Boot on the backend, React and TypeScript on the frontend</h3>
 
-- 🔭 I’m currently working on [Cogito-AI Brainstorming Assistant Web Application](https://github.com/rohinigudimetla/cogito)
-
-- 🌱 I’m currently learning **Next.js, Jest**
-
-- 💬 Ask me about **HTML, CSS, Javascript, Typescript, React and Next.js**
-
-- 📫 Reach out to me at **rohinigudimetla174@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1w5U1HMYH1Mf6YDKb58Ns8agqyE0LcE1s/view?usp=sharing](https://drive.google.com/file/d/1w5U1HMYH1Mf6YDKb58Ns8agqyE0LcE1s/view?usp=sharing)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rohinigudimetla" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohinigudimetla" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/rohinigudimetla174" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="rohinigudimetla174" height="30" width="40" /></a>
+<p align="center">
+<a href="https://rohinigudimetla.com"><img src="https://img.shields.io/badge/Portfolio-rohinigudimetla.com-111111?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://rohinigudimetla.com/rohini-gudimetla-resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111111?style=for-the-badge" alt="Resume" /></a>
+<a href="https://linkedin.com/in/rohinigudimetla"><img src="https://img.shields.io/badge/LinkedIn-rohinigudimetla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:rohinigudimetla174@gmail.com"><img src="https://img.shields.io/badge/Email-rohinigudimetla174%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+I build backend systems in Java and Spring Boot and the React frontends that sit on top of them. I have an M.S. in Software Development from Boston University and I'm based in Boston. I write an architecture decision record for every significant design choice, so you can see why things are built the way they are.
+
+---
+
+## 🔭 Featured projects
+
+### [Clove](https://github.com/rohinigudimetla/clove) · [Live](https://clove.rohinigudimetla.com) · [System design](https://clove.rohinigudimetla.com/system-design/)
+A self-hosted job queue. Applications submit long-running tasks over a REST API, and worker threads run them in the background so the caller isn't kept waiting.
+
+- Prevented two workers from claiming the same job by comparing 4 concurrency-control approaches and choosing one where workers never block each other. A 200-job, 4-worker test found no job claimed twice.
+- Designed separate queues, each with its own workers, so short jobs don't wait behind long ones. With every long-job worker busy, short jobs started within 1.6 seconds.
+- At-least-once job execution with crash recovery: jobs interrupted by a server crash go back in the queue.
+- Weighed 18 options across 7 architecture decision records, and published a system design document with diagrams and measured performance.
+
+`Java` `Spring Boot` `PostgreSQL` `AWS S3` `Docker` `Testcontainers`
+
+### [PocketLibrary](https://github.com/rohinigudimetla/Pocket-Library) · [Live](https://pocklib.site)
+A full-stack book tracker, built up layer by layer with 16 architecture decision records.
+
+- Spring Boot API on PostgreSQL, deployed to a Kubernetes cluster on EC2 through a GitHub Actions pipeline with rolling updates.
+- Spring Security with JWT authentication, Redis-backed token revocation on logout, and rate limiting on login.
+- React and TypeScript frontend on S3 and CloudFront, deployed by its own GitHub Actions pipeline.
+- Tests across JUnit 5, Mockito, Vitest and React Testing Library, run on every push.
+
+`Java` `Spring Boot` `PostgreSQL` `Redis` `React` `TypeScript` `Kubernetes` `AWS` `GitHub Actions`
+
+---
+
+## 💼 Experience
+
+**Software Development Consultant** · Early Stage Digital Analytics Initiative · Oct – Nov 2025
+Sole developer of a client booking system in Next.js and Supabase, with Google Calendar OAuth2 and transactional email. [Live](https://earlystage-analytics.vercel.app/) · [Code](https://github.com/rohinigudimetla/earlystage-digi-analytics)
+
+**Front End Developer Intern** · World Salon · Jul 2024 – Jan 2025
+Built responsive React pages from Figma designs for the live member-facing product. [world-salon.com](https://world-salon.com)
+
+---
+
+## 🛠️ Tech stack
+
+| | |
+|---|---|
+| **Languages** | Java, TypeScript, JavaScript, SQL |
+| **Frameworks** | Spring Boot, Spring Security, Hibernate, React, Next.js |
+| **Databases** | PostgreSQL, Redis |
+| **Infrastructure** | AWS (EC2, S3, RDS, CloudFront, CloudWatch), Docker, Kubernetes |
+| **CI/CD** | GitHub Actions |
+| **Testing** | JUnit 5, Mockito, Testcontainers, Vitest, React Testing Library |
+| **Tools** | Maven, Flyway, Liquibase, Git, Tailwind CSS, Bootstrap |
+
+<p align="left"> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="36" height="36"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="36" height="36"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="36" height="36"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="36" height="36"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="36" height="36"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="36" height="36"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="36" height="36"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="36" height="36"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="36" height="36"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="36" height="36"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="36" height="36"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="36" height="36"/> </a> </p>
+
+---
+
+## 🎓 Education
+
+**Boston University** · M.S., Software Development · 2025
+**Amrita School of Engineering**, Bangalore · B.Tech, Electronics and Computer Engineering · 2023
+
+<p align="left">
+<a href="https://www.leetcode.com/rohinigudimetla174" target="blank"><img src="https://img.shields.io/badge/LeetCode-rohinigudimetla174-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+</p>
